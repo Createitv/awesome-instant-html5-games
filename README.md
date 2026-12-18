@@ -33,6 +33,16 @@ A curated open index of **1,000+ free, zero-download HTML5 browser games** and *
 - [Sports & Ball Games](https://playgamewith.us/category/sports/)
 - [Casual & Idle Tycoon Games](https://playgamewith.us/category/casual/)
 
+## Curated Browser Game Guides & Top Lists
+
+- [All Browser Game Guides](https://playgamewith.us/guides/)
+- [Best Free Games Like Clear the Desert & Clear the Sand](https://playgamewith.us/guides/games-like-clear-the-desert-sand-cleaning/)
+- [Best Free Unblocked Browser Games for Chromebook (2026)](https://playgamewith.us/guides/best-unblocked-chromebook-games/)
+- [Best Free 2-Player & Multiplayer Browser Games](https://playgamewith.us/guides/best-2-player-browser-games/)
+- [Best Free Idle, Clicker & Tycoon Browser Games](https://playgamewith.us/guides/best-idle-tycoon-browser-games/)
+- [Best Free 3D WebGL Browser Games](https://playgamewith.us/guides/best-3d-webgl-browser-games/)
+- [Satisfying Cleaning & Sand Simulator Collection](https://playgamewith.us/collections/satisfying-cleaning-sand-simulator-games/)
+
 ## Machine-Readable Endpoints
 
 - Full JSON Catalog (1,000 games): https://playgamewith.us/games.json
